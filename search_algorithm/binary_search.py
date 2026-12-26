@@ -4,5 +4,5 @@ def binary_search(numbers, target):
     high = len(numbers)-1
     while low <= high:
         mid = (low + high) / 2
-        
-    
+        if numbers[mid] == target:
+            
