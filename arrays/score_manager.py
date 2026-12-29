@@ -1,7 +1,6 @@
 student_score = [84, 93, 72, 85,45]
 total_score = 0
-highest_score = 0
-
+highest_score = student_score[0]
 for score in student_score:
     total_score += score
     if score > highest_score:
