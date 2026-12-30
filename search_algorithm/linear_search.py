@@ -1,4 +1,5 @@
 student_ids = [104, 108, 112, 116, 120, 124, 128, 132]
 def linear_search(number, target):
     for num in range(len(number)):
-        
+        if number[num] != target:
+          
