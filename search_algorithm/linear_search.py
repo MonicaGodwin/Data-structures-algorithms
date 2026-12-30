@@ -4,3 +4,5 @@ def linear_search(number, target):
         if number[num] != target:
             return -1
     return num
+
+linear_search(student_ids, 120)
